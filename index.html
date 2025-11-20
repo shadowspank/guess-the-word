@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Guess the Word!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Guess the Word!</h1>
+      <button id="theme-toggle" aria-label="Toggle dark mode">Dark Mode</button>
+    </div>
+
+    <div class="daily-badge">Daily Challenge</div>
+
+    <div class="score-container">
+      <p>Score: <span id="score">0</span></p>
+      <p>High Score: <span id="high-score">0</span></p>
+      <button id="sound-toggle">Sound On</button>
+    </div>
+
+    <p id="word-display"></p>
+    <p>Guesses left: <span id="guesses-left">10</span></p>
+    <p>Wrong letters: <span id="wrong-letters"></span></p>
+    
+    <div class="input-group">
+      <input type="text" id="letter-input" maxlength="1" placeholder="?" autofocus />
+      <button id="guess-btn">Guess</button>
+      <button id="hint-btn">Hint (<span id="hints-left">2</span>)</button>
+    </div>
+    
+    <p id="message"></p>
+    <button id="restart-btn" style="display:none;">New Game</button>
+  </div>
+
+  <canvas id="confetti-canvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
